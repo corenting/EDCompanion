@@ -8,6 +8,7 @@ public class InternalNamingUtils {
         return switch (nameToMatch) {
             case "adder" -> "Adder";
             case "anaconda" -> "Anaconda";
+            case "anacondamkii" -> "Anaconda Mk II";
             case "asp" -> "Asp Explorer";
             case "asp_scout" -> "Asp Scout";
             case "belugaliner" -> "Beluga Liner";
@@ -36,6 +37,7 @@ public class InternalNamingUtils {
             case "lakonminer" -> "Type-11 Prospector";
             case "mamba" -> "Mamba";
             case "mandalay" -> "Mandalay";
+            case "mediumsmuggler01" -> "Copperhead";
             case "mediumtransport01" -> "Lynx Highliner";
             case "orca" -> "Orca";
             case "panthermkii" -> "Panther Clipper Mk II";
